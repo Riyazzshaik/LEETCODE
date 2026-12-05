@@ -31,6 +31,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,5 +60,10 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->

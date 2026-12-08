@@ -17,6 +17,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Riyazzshaik/LEETCODE/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,6 +59,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

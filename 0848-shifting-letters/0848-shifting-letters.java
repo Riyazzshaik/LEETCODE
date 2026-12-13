@@ -11,3 +11,23 @@ class Solution {
         return new String(arr);
     }
 }
+
+
+
+
+
+
+
+/*
+class Solution {
+    public String shiftingLetters(String s, int[] shifts) {
+        char[] arr=s.toCharArray();
+        for(int i=0;i<arr.length;i++){
+            for(int j=i;j<shifts.length;j++){
+                arr[i]=(char)(arr[i]+shifts[j]);
+            }
+        }
+        return new String(arr);
+    }
+}
+*/

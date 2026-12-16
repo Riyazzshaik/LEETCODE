@@ -26,6 +26,7 @@
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -46,6 +47,7 @@
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -79,6 +81,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
+| [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -16,6 +16,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Riyazzshaik/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -72,6 +73,7 @@
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |

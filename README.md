@@ -19,6 +19,7 @@
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Riyazzshaik/LEETCODE/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -76,6 +77,7 @@
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 ## String
 | Problem Name | Difficulty |

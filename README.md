@@ -26,6 +26,7 @@
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2574-left-and-right-sum-differences](https://github.com/Riyazzshaik/LEETCODE/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
@@ -81,6 +82,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
+| [2574-left-and-right-sum-differences](https://github.com/Riyazzshaik/LEETCODE/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## String
 | Problem Name | Difficulty |

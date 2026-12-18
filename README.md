@@ -33,6 +33,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Riyazzshaik/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -40,6 +41,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Riyazzshaik/LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -89,6 +91,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Riyazzshaik/LEETCODE/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Riyazzshaik/LEETCODE/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -133,4 +136,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->

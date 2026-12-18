@@ -72,6 +72,7 @@
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Sliding Window
@@ -97,6 +98,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Riyazzshaik/LEETCODE/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Riyazzshaik/LEETCODE/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -147,4 +149,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 <!---LeetCode Topics End-->

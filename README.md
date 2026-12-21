@@ -65,6 +65,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -74,6 +75,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -100,6 +102,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/Riyazzshaik/LEETCODE/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Riyazzshaik/LEETCODE/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -157,9 +160,18 @@
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Riyazzshaik/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 <!---LeetCode Topics End-->

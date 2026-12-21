@@ -66,6 +66,7 @@
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -77,6 +78,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -104,6 +106,7 @@
 | [0008-string-to-integer-atoi](https://github.com/Riyazzshaik/LEETCODE/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Riyazzshaik/LEETCODE/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -161,6 +164,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |

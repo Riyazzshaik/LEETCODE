@@ -12,6 +12,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Riyazzshaik/LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
+| [0035-search-insert-position](https://github.com/Riyazzshaik/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0053-maximum-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Riyazzshaik/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -167,6 +168,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/Riyazzshaik/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
 ## Counting

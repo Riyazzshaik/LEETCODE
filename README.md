@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
+| [2651-calculate-delayed-arrival-time](https://github.com/Riyazzshaik/LEETCODE/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Array
 | Problem Name | Difficulty |

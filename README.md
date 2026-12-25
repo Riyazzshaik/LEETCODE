@@ -8,6 +8,7 @@
 | [0009-palindrome-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Riyazzshaik/LEETCODE/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
@@ -65,6 +66,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |

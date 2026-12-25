@@ -10,6 +10,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Riyazzshaik/LEETCODE/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1952-three-divisors](https://github.com/Riyazzshaik/LEETCODE/tree/main/1952-three-divisors/) | Easy |
+| [2119-a-number-after-a-double-reversal](https://github.com/Riyazzshaik/LEETCODE/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |

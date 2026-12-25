@@ -13,6 +13,7 @@
 | [2119-a-number-after-a-double-reversal](https://github.com/Riyazzshaik/LEETCODE/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Riyazzshaik/LEETCODE/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Riyazzshaik/LEETCODE/tree/main/2651-calculate-delayed-arrival-time/) | Easy |

@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Riyazzshaik/LEETCODE/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
@@ -200,4 +201,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->

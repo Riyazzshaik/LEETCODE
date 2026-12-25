@@ -10,6 +10,7 @@
 | [2413-smallest-even-multiple](https://github.com/Riyazzshaik/LEETCODE/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Riyazzshaik/LEETCODE/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2525-categorize-box-according-to-criteria](https://github.com/Riyazzshaik/LEETCODE/tree/main/2525-categorize-box-according-to-criteria/) | Easy |
+| [2544-alternating-digit-sum](https://github.com/Riyazzshaik/LEETCODE/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Riyazzshaik/LEETCODE/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Array

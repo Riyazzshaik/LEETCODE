@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0009-palindrome-number/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
+| [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Riyazzshaik/LEETCODE/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1952-three-divisors](https://github.com/Riyazzshaik/LEETCODE/tree/main/1952-three-divisors/) | Easy |
@@ -60,6 +61,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Riyazzshaik/LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
 | [0165-compare-version-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0165-compare-version-numbers/) | Medium |
+| [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [0647-palindromic-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/0647-palindromic-substrings/) | Medium |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -92,6 +94,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
@@ -225,4 +228,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1952-three-divisors](https://github.com/Riyazzshaik/LEETCODE/tree/main/1952-three-divisors/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 <!---LeetCode Topics End-->

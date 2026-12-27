@@ -9,6 +9,7 @@
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Riyazzshaik/LEETCODE/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [1518-water-bottles](https://github.com/Riyazzshaik/LEETCODE/tree/main/1518-water-bottles/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1952-three-divisors](https://github.com/Riyazzshaik/LEETCODE/tree/main/1952-three-divisors/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/Riyazzshaik/LEETCODE/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
@@ -71,6 +72,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1518-water-bottles](https://github.com/Riyazzshaik/LEETCODE/tree/main/1518-water-bottles/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |

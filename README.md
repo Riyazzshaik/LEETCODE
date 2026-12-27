@@ -20,6 +20,7 @@
 | [2544-alternating-digit-sum](https://github.com/Riyazzshaik/LEETCODE/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Riyazzshaik/LEETCODE/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3848-check-digitorial-permutation](https://github.com/Riyazzshaik/LEETCODE/tree/main/3848-check-digitorial-permutation/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,6 +194,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [3848-check-digitorial-permutation](https://github.com/Riyazzshaik/LEETCODE/tree/main/3848-check-digitorial-permutation/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |

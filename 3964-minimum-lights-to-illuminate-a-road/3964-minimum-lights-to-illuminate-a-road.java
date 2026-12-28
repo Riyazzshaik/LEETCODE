@@ -1,3 +1,4 @@
+
 class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
@@ -32,4 +33,24 @@ class Solution {
 
         return count;
     }
+} /*
+class Solution {
+    public int minLights(int[] lights) {
+        int count = 0;
+
+        int a = lights[0];
+        for (int i = 1; i < lights.length - 1; i++) {
+            if (lights.length <= 3 && (lights[i] == 0 && (a == 0 || lights[i + 1] == 0))) {
+                count++;
+                return count;
+            }
+            if (lights[i] == 0 && (a == 0 || lights[i + 1] == 0)) {
+                lights[i] = 1;
+                count++;
+                a = lights[i];
+            }
+        }
+        return count;
+    }
 }
+*/

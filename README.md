@@ -50,6 +50,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/Riyazzshaik/LEETCODE/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Riyazzshaik/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -127,6 +128,7 @@
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/Riyazzshaik/LEETCODE/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Riyazzshaik/LEETCODE/tree/main/3028-ant-on-the-boundary/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Riyazzshaik/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |

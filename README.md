@@ -9,6 +9,7 @@
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [1175-prime-arrangements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1175-prime-arrangements/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Riyazzshaik/LEETCODE/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1518-water-bottles](https://github.com/Riyazzshaik/LEETCODE/tree/main/1518-water-bottles/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
@@ -239,9 +240,18 @@
 ## Sieve Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1175-prime-arrangements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1175-prime-arrangements/) | Easy |
 | [1952-three-divisors](https://github.com/Riyazzshaik/LEETCODE/tree/main/1952-three-divisors/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1175-prime-arrangements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1175-prime-arrangements/) | Easy |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1175-prime-arrangements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1175-prime-arrangements/) | Easy |
 <!---LeetCode Topics End-->

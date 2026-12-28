@@ -37,6 +37,7 @@
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -67,6 +68,7 @@
 | [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/0647-palindromic-substrings/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -90,6 +92,7 @@
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Quicksort

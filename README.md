@@ -122,6 +122,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Riyazzshaik/LEETCODE/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Sliding Window
@@ -155,6 +156,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Riyazzshaik/LEETCODE/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Riyazzshaik/LEETCODE/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |

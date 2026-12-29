@@ -38,6 +38,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
+| [0860-lemonade-change](https://github.com/Riyazzshaik/LEETCODE/tree/main/0860-lemonade-change/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Riyazzshaik/LEETCODE/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -196,6 +197,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Riyazzshaik/LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
+| [0860-lemonade-change](https://github.com/Riyazzshaik/LEETCODE/tree/main/0860-lemonade-change/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |

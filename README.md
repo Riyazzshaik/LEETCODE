@@ -30,6 +30,7 @@
 | [0035-search-insert-position](https://github.com/Riyazzshaik/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0053-maximum-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Riyazzshaik/LEETCODE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -67,6 +68,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Riyazzshaik/LEETCODE/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/Riyazzshaik/LEETCODE/tree/main/0011-container-with-most-water/) | Medium |
+| [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
 | [0165-compare-version-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0165-compare-version-numbers/) | Medium |
 | [0202-happy-number](https://github.com/Riyazzshaik/LEETCODE/tree/main/0202-happy-number/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0633-sum-of-square-numbers/) | Medium |
@@ -95,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Riyazzshaik/LEETCODE/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -104,6 +107,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/Riyazzshaik/LEETCODE/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,4 +261,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1175-prime-arrangements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1175-prime-arrangements/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->

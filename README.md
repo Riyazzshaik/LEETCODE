@@ -35,6 +35,7 @@
 | [0152-maximum-product-subarray](https://github.com/Riyazzshaik/LEETCODE/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Riyazzshaik/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0540-single-element-in-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
@@ -212,6 +213,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Riyazzshaik/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
+| [0540-single-element-in-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
 ## Counting

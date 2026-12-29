@@ -41,6 +41,7 @@
 | [0905-sort-array-by-parity](https://github.com/Riyazzshaik/LEETCODE/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -132,6 +133,7 @@
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1480-running-sum-of-1d-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Riyazzshaik/LEETCODE/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/Riyazzshaik/LEETCODE/tree/main/2574-left-and-right-sum-differences/) | Easy |

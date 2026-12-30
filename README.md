@@ -36,6 +36,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Riyazzshaik/LEETCODE/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Riyazzshaik/LEETCODE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [0682-baseball-game](https://github.com/Riyazzshaik/LEETCODE/tree/main/0682-baseball-game/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Riyazzshaik/LEETCODE/tree/main/0724-find-pivot-index/) | Easy |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
@@ -89,6 +90,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/Riyazzshaik/LEETCODE/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Riyazzshaik/LEETCODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [1518-water-bottles](https://github.com/Riyazzshaik/LEETCODE/tree/main/1518-water-bottles/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Riyazzshaik/LEETCODE/tree/main/1688-count-of-matches-in-tournament/) | Easy |
@@ -172,6 +174,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0682-baseball-game](https://github.com/Riyazzshaik/LEETCODE/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Riyazzshaik/LEETCODE/tree/main/0844-backspace-string-compare/) | Easy |
 | [0856-score-of-parentheses](https://github.com/Riyazzshaik/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/Riyazzshaik/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |

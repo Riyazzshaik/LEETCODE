@@ -53,6 +53,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Riyazzshaik/LEETCODE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Riyazzshaik/LEETCODE/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Riyazzshaik/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Riyazzshaik/LEETCODE/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Riyazzshaik/LEETCODE/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Riyazzshaik/LEETCODE/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -113,6 +114,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Riyazzshaik/LEETCODE/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Riyazzshaik/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -234,6 +236,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Riyazzshaik/LEETCODE/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/Riyazzshaik/LEETCODE/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [3848-check-digitorial-permutation](https://github.com/Riyazzshaik/LEETCODE/tree/main/3848-check-digitorial-permutation/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |

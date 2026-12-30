@@ -1,19 +1,22 @@
 class Solution {
     public boolean backspaceCompare(String s, String t) {
-        return build(s).equals(build(t));
-    }
+        Stack<Character> st1 = new Stack<>();
+        Stack<Character> st2 = new Stack<>();
 
-    private String build(String str) {
-        StringBuilder sb = new StringBuilder();
-
-        for (char c : str.toCharArray()) {
-            if (c != '#') {
-                sb.append(c);
-            } else if (sb.length() > 0) {
-                sb.deleteCharAt(sb.length() - 1);
+        for(char c : s.toCharArray()) {
+            if(c >= 'a' && c <= 'z') st1.push(c);
+            else{
+                if(!st1.isEmpty()) st1.pop();
             }
         }
 
-        return sb.toString();
+        for(char c : t.toCharArray()) {
+            if(c >= 'a' && c <= 'z') st2.push(c);
+            else{
+                if(!st2.isEmpty()) st2.pop();
+            }
+        }
+
+        return st1.equals(st2);
     }
 }

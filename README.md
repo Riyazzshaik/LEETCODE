@@ -155,6 +155,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Riyazzshaik/LEETCODE/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/0647-palindromic-substrings/) | Medium |
 | [0848-shifting-letters](https://github.com/Riyazzshaik/LEETCODE/tree/main/0848-shifting-letters/) | Medium |
+| [0856-score-of-parentheses](https://github.com/Riyazzshaik/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/Riyazzshaik/LEETCODE/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Riyazzshaik/LEETCODE/tree/main/1750-minimum-length-of-string-after-deleting-similar-ends/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riyazzshaik/LEETCODE/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
@@ -168,6 +169,7 @@
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0856-score-of-parentheses](https://github.com/Riyazzshaik/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/Riyazzshaik/LEETCODE/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Riyazzshaik/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Depth-First Search
@@ -278,4 +280,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Riyazzshaik/LEETCODE/tree/main/0075-sort-colors/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0856-score-of-parentheses](https://github.com/Riyazzshaik/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
 <!---LeetCode Topics End-->

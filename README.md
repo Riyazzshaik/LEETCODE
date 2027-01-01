@@ -230,6 +230,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Riyazzshaik/LEETCODE/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Riyazzshaik/LEETCODE/tree/main/0069-sqrtx/) | Easy |
+| [0278-first-bad-version](https://github.com/Riyazzshaik/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Riyazzshaik/LEETCODE/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/Riyazzshaik/LEETCODE/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Riyazzshaik/LEETCODE/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -301,4 +302,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0856-score-of-parentheses](https://github.com/Riyazzshaik/LEETCODE/tree/main/0856-score-of-parentheses/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Riyazzshaik/LEETCODE/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
